@@ -1,0 +1,27 @@
+{
+  "country": "PORTUGAL",
+  "episode": 1,
+  "channel": "DEIN KANAL",
+  "handle": "@deinkanal",
+  "segments": [
+    { "scene": "intro",   "text": "Auswander-Check, Teil {1|eins|gold}: {Portugal|Portugal|gold}." },
+    { "scene": "title",   "text": "Sonne, Meer und angeblich {günstig|günstig|green} leben." },
+    { "scene": "title2",  "text": "Aber stimmt das {noch?|noch?|red}" },
+    { "scene": "blocks",  "text": "Lass uns das mal nachrechnen." },
+    { "scene": "deNetto", "text": "In Deutschland hat ein Durchschnittsverdiener rund {2.600 €|zweitausendsechshundert Euro|white} netto." },
+    { "scene": "ptMin",   "text": "In Portugal liegt der Mindestlohn bei nur {920 €|neunhundertzwanzig Euro|red}." },
+    { "scene": "job",     "text": "Mit einem portugiesischen Job wird es also {eng.|eng.|red}" },
+    { "scene": "remote",  "text": "Die Lösung: Du arbeitest {remote|rimout|green} und verdienst weiter dein {deutsches|deutsches|gold} Gehalt." },
+    { "scene": "miete",   "text": "Dann die Miete. Eine Einzimmerwohnung in Lissabon kostet rund {1.200 €|zwölfhundert Euro|red}." },
+    { "scene": "berlin",  "text": "Pro Quadratmeter ist das {teurer|teurer|red} als in Berlin!" },
+    { "scene": "inland",  "text": "Im Landesinneren zahlst du eher {600 €|sechshundert Euro|gold}." },
+    { "scene": "essen",   "text": "Essen? Ein Mittagsmenü gibt es für {10 €|zehn Euro|gold}, der Kaffee kostet {1 €|einen Euro.|green}" },
+    { "scene": "uebrig",  "text": "Mit allen Nebenkosten bleiben dir rund {1.000 €|tausend Euro|green} übrig." },
+    { "scene": "haken",   "text": "Und wo ist der {Haken?|Haken?|red}" },
+    { "scene": "visum",   "text": "Als EU-Bürger brauchst du {kein|kein|green} Visum." },
+    { "scene": "steuer",  "text": "Aber wer länger als {183|hundertdreiundachtzig|gold} Tage bleibt, zahlt in Portugal {Steuern.|Steuern.|red}" },
+    { "scene": "nhr",     "text": "Und der alte Steuerbonus für Neuankömmlinge wurde {abgeschafft.|abgeschafft.|red}" },
+    { "scene": "fazit",   "text": "Mein Fazit: Portugal ist {wunderschön,|wunderschön,|gold} aber kein {Billigland|Billigland|red} mehr." },
+    { "scene": "cta",     "text": "Würdest du nach Portugal auswandern? {Schreib's|Schreibs|gold} in die Kommentare!" }
+  ]
+}

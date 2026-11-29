@@ -1,6 +1,6 @@
 """Synthesize the voiceover with the free Piper voice and build a word timeline.
 
-Usage: python3 tts.py <voice.onnx>
+Usage: python3 tts.py <voice.onnx> [speaker_id]
 Writes build/voice.wav and build/timeline.json
 """
 import json, re, subprocess, sys, wave, os
@@ -10,7 +10,8 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 BUILD = os.path.join(HERE, "build")
 os.makedirs(BUILD, exist_ok=True)
 MODEL = sys.argv[1]
-SR = 16000
+SPEAKER = sys.argv[2] if len(sys.argv) > 2 else "0"
+SR = json.load(open(MODEL + ".json"))["audio"]["sample_rate"]
 GAP = 0.22          # pause between segments (s)
 LENGTH_SCALE = "0.88"  # <1 = faster speech
 
@@ -29,7 +30,7 @@ def parse(text):
 
 def synth(text, path):
     subprocess.run(["python3", "-m", "piper", "-m", MODEL, "-f", path,
-                    "--length-scale", LENGTH_SCALE, "--sentence-silence", "0"],
+                    "--length-scale", LENGTH_SCALE, "-s", SPEAKER, "--sentence-silence", "0"],
                    input=text.encode(), check=True, capture_output=True)
     with wave.open(path) as w:
         return np.frombuffer(w.readframes(w.getnframes()), dtype=np.int16)

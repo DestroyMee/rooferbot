@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Impressum – Zahnarztpraxis Dr. Deibler</title>
+  <meta name="description" content="Gemeinschaftspraxis Dr. Gabriele Deibler & Dr. Roland Deibler in Stuttgart-Weilimdorf. Implantologie, Endodontologie, CAD-Restaurationen und Beratung zur Kieferorthopädie. Für gesetzlich Versicherte, Privatpatienten und Selbstzahler.">
+  <style>
+    :root{
+      --ink:#14232b; --muted:#56666f; --line:#dfe7ea; --bg:#f6f9fa; --white:#fff;
+      --brand:#0e6f7a; --brand-dark:#0a535b; --brand-soft:#e3f1f2; --accent:#c9a46a;
+      --radius:14px; --max:1120px;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;font-family:"Segoe UI",system-ui,-apple-system,Roboto,"Helvetica Neue",Arial,sans-serif;color:var(--ink);background:var(--white);line-height:1.6;font-size:17px}
+    img{max-width:100%;display:block}
+    a{color:var(--brand)}
+    .wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+    h1,h2,h3{line-height:1.2;margin:0 0 .5em;font-weight:650;letter-spacing:-.01em}
+    h1{font-size:clamp(2rem,4.5vw,3.1rem)}
+    h2{font-size:clamp(1.6rem,3vw,2.2rem)}
+    h3{font-size:1.15rem}
+    p{margin:0 0 1em}
+    .eyebrow{display:inline-block;font-size:.82rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--brand);margin-bottom:.8em}
+    .lead{font-size:1.15rem;color:var(--muted);max-width:60ch}
+
+    /* Platzhalter – vor Veröffentlichung ersetzen */
+    .ph{background:#fff4d6;border:1px dashed #d9a520;border-radius:6px;padding:0 .35em;color:#7a5600;font-style:normal}
+
+    /* Header */
+    header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:saturate(1.4) blur(8px);border-bottom:1px solid var(--line)}
+    .nav{display:flex;align-items:center;justify-content:space-between;height:72px;gap:16px}
+    .logo{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink)}
+    .logo-mark{width:40px;height:40px;border-radius:10px;background:var(--brand);display:grid;place-items:center;flex:none}
+    .logo-text{line-height:1.15}
+    .logo-text strong{display:block;font-size:1.02rem}
+    .logo-text span{font-size:.8rem;color:var(--muted)}
+    nav ul{display:flex;gap:28px;list-style:none;margin:0;padding:0}
+    nav a{text-decoration:none;color:var(--ink);font-size:.96rem;font-weight:500}
+    nav a:hover{color:var(--brand)}
+    .btn{display:inline-flex;align-items:center;gap:8px;background:var(--brand);color:#fff;text-decoration:none;font-weight:600;padding:12px 22px;border-radius:999px;border:2px solid var(--brand);transition:background .2s,border-color .2s;font-size:.98rem}
+    .btn:hover{background:var(--brand-dark);border-color:var(--brand-dark)}
+    .btn.ghost{background:transparent;color:var(--brand)}
+    .btn.ghost:hover{background:var(--brand-soft)}
+    .menu-toggle{display:none;background:none;border:0;padding:8px;cursor:pointer}
+
+    /* Hero */
+    .hero{background:linear-gradient(180deg,var(--brand-soft),var(--white));padding:84px 0 72px}
+    .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}
+    .hero .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+    .chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px;padding:0;list-style:none}
+    .chips li{background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:.9rem;color:var(--muted)}
+    .hero-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:30px;box-shadow:0 18px 40px -24px rgba(14,111,122,.35)}
+    .hero-card h3{margin-bottom:.9em}
+    .info-row{display:flex;gap:14px;padding:12px 0;border-top:1px solid var(--line)}
+    .info-row:first-of-type{border-top:0;padding-top:0}
+    .info-row svg{flex:none;margin-top:3px}
+    .info-row small{display:block;color:var(--muted);font-size:.82rem}
+
+    section{padding:88px 0}
+    .section-head{max-width:680px;margin-bottom:44px}
+
+    /* Leistungen */
+    .grid-4{display:grid;grid-template-columns:repeat(6,1fr);gap:22px}
+    .grid-4 > *{grid-column:span 2}
+    .grid-4 > :nth-child(n+4){grid-column:span 3}
+    .card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:28px;transition:transform .2s,box-shadow .2s}
+    .card:hover{transform:translateY(-3px);box-shadow:0 14px 30px -20px rgba(20,35,43,.3)}
+    .icon{width:52px;height:52px;border-radius:12px;background:var(--brand-soft);display:grid;place-items:center;margin-bottom:18px}
+    .card p{color:var(--muted);font-size:.96rem;margin:0}
+
+    /* Praxis */
+    .praxis{background:var(--bg)}
+    .two-col{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+    .doctors{display:grid;gap:18px}
+    .doctor{display:flex;gap:18px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:20px}
+    .avatar{width:72px;height:72px;border-radius:50%;background:linear-gradient(135deg,var(--brand),#3aa0a8);color:#fff;display:grid;place-items:center;font-weight:650;font-size:1.3rem;flex:none}
+    .doctor small{color:var(--muted)}
+    .photo{margin:0;display:flex;gap:18px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:14px}
+    .photo img{width:140px;height:200px;object-fit:cover;border-radius:10px;flex:none}
+    .photo figcaption{color:var(--muted);font-size:.95rem}
+    .patients{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0 0;padding:0;list-style:none}
+    .patients li{display:flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 14px;font-weight:500;font-size:.95rem}
+
+    /* Werte */
+    .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+    .value{padding:28px;border-radius:var(--radius);background:var(--brand-soft)}
+    .value h3{color:var(--brand-dark)}
+    .value p{margin:0;color:var(--ink)}
+    .note{margin-top:26px;font-size:.88rem;color:var(--muted)}
+
+    /* Akut */
+    .akut{background:var(--brand);color:#fff;padding:56px 0}
+    .akut-inner{display:flex;align-items:center;justify-content:space-between;gap:28px;flex-wrap:wrap}
+    .akut h2{margin:0 0 .3em}
+    .akut p{margin:0;opacity:.9;max-width:60ch}
+    .akut .btn{background:#fff;color:var(--brand-dark);border-color:#fff}
+    .akut .btn:hover{background:var(--brand-soft)}
+
+    /* Kontakt */
+    .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+    .panel{border:1px solid var(--line);border-radius:var(--radius);padding:30px;background:#fff}
+    table.hours{width:100%;border-collapse:collapse}
+    table.hours td{padding:9px 0;border-bottom:1px solid var(--line)}
+    table.hours td:last-child{text-align:right;color:var(--muted)}
+    .map-link{display:flex;flex-direction:column;justify-content:flex-end;min-height:200px;border-radius:12px;padding:22px;margin-top:20px;text-decoration:none;color:#fff;
+      background:linear-gradient(160deg,rgba(14,111,122,.55),rgba(10,83,91,.95)),repeating-linear-gradient(45deg,#cfe3e5 0 2px,#e8f2f3 2px 22px)}
+    .map-link strong{font-size:1.1rem}
+
+    footer{background:var(--ink);color:#c5d0d5;padding:44px 0;font-size:.92rem}
+    .foot{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+    footer a{color:#fff;text-decoration:none;margin-left:20px}
+    footer a:hover{text-decoration:underline}
+
+    @media (max-width:960px){
+      .hero-grid,.two-col,.contact-grid{grid-template-columns:1fr;gap:36px}
+      .grid-3{grid-template-columns:1fr}
+      .grid-4{grid-template-columns:1fr 1fr}
+      .grid-4 > *, .grid-4 > :nth-child(n+4){grid-column:auto}
+      .grid-4 > :last-child{grid-column:1 / -1}
+    }
+    @media (max-width:760px){
+      body{font-size:16px}
+      section{padding:64px 0}
+      .hero{padding:56px 0}
+      .menu-toggle{display:block}
+      nav{position:absolute;top:72px;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);display:none}
+      nav.open{display:block}
+      nav ul{flex-direction:column;gap:0;padding:8px 24px 16px}
+      nav li a{display:block;padding:12px 0;border-bottom:1px solid var(--line)}
+      .nav .btn.header-cta{display:none}
+      footer a{margin:0 20px 0 0}
+      .grid-4{grid-template-columns:1fr}
+    }
+  </style>
+<style>.legal{padding:64px 0 88px}.legal .wrap{max-width:780px}.legal h2{font-size:1.3rem;margin-top:2em}.legal p,.legal li{color:var(--ink)}.legal .hint{background:#fff4d6;border:1px dashed #d9a520;border-radius:10px;padding:14px 18px;color:#7a5600;font-size:.95rem}</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="index.html" aria-label="Zur Startseite">
+      <span class="logo-mark" aria-hidden="true">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7.5 3C5 3 3.5 5 3.5 7.5c0 2 .8 3.3 1.3 5 .6 2.3.7 8.5 2.7 8.5 1.8 0 1.6-5 4.5-5s2.7 5 4.5 5c2 0 2.1-6.2 2.7-8.5.5-1.7 1.3-3 1.3-5C20.5 5 19 3 16.5 3c-2 0-2.8 1.2-4.5 1.2S9.5 3 7.5 3z"/></svg>
+      </span>
+      <span class="logo-text"><strong>Zahnarztpraxis Dr. Deibler</strong><span>Stuttgart-Weilimdorf</span></span>
+    </a>
+    <nav id="menu" aria-label="Hauptnavigation">
+      <ul>
+        <li><a href="index.html#leistungen">Leistungen</a></li>
+        <li><a href="index.html#praxis">Praxis</a></li>
+        <li><a href="index.html#patienten">Für Patienten</a></li>
+        <li><a href="index.html#kontakt">Kontakt</a></li>
+      </ul>
+    </nav>
+    <a class="btn header-cta" href="index.html#kontakt">Termin vereinbaren</a>
+    <button class="menu-toggle" aria-label="Menü öffnen" aria-controls="menu" aria-expanded="false">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
+</header>
+
+<main class="legal"><div class="wrap"><h1>Impressum</h1>
+<p class="hint">Vorlage – bitte von der Praxis prüfen lassen. Gelb markierte Angaben ergänzen.</p>
+<h2>Angaben gemäß § 5 DDG</h2>
+<p>Gemeinschaftspraxis Dr. Gabriele Deibler &amp; Dr. Roland Deibler<br><em class="ph">Rechtsform, z. B. Berufsausübungsgemeinschaft (GbR)</em><br>Kaiserslauterer Str. 14<br>70499 Stuttgart-Weilimdorf</p>
+<p>Vertreten durch: Dr. Gabriele Deibler und Dr. Roland Deibler</p>
+<h2>Kontakt</h2>
+<p>Telefon: <a href="tel:+497118894782">0711 889 47 82</a><br>E-Mail: <em class="ph">Eine E-Mail-Adresse oder ein Kontaktformular ist für das Impressum gesetzlich vorgeschrieben.</em></p>
+<h2>Berufsbezeichnung und berufsrechtliche Regelungen</h2>
+<p>Gesetzliche Berufsbezeichnung: Zahnärztin bzw. Zahnarzt, verliehen in der Bundesrepublik Deutschland.</p>
+<p>Zuständige Kammer:<br>Landeszahnärztekammer Baden-Württemberg<br>Albstadtweg 9, 70567 Stuttgart<br><a href="https://lzk-bw.de" target="_blank" rel="noopener">lzk-bw.de</a></p>
+<p>Zuständige Kassenzahnärztliche Vereinigung:<br>Kassenzahnärztliche Vereinigung Baden-Württemberg<br>Albstadtweg 9, 70567 Stuttgart<br><a href="https://www.kzvbw.de" target="_blank" rel="noopener">kzvbw.de</a></p>
+<p>Es gelten insbesondere das Heilberufe-Kammergesetz Baden-Württemberg, die Berufsordnung der Landeszahnärztekammer Baden-Württemberg, das Zahnheilkundegesetz sowie die Gebührenordnung für Zahnärzte (GOZ). Die Regelungen sind bei der Landeszahnärztekammer abrufbar.</p>
+<h2>Umsatzsteuer</h2>
+<p><em class="ph">Falls vorhanden: Umsatzsteuer-Identifikationsnummer – sonst Abschnitt entfernen.</em></p>
+<h2>Berufshaftpflichtversicherung</h2>
+<p><em class="ph">Name und Anschrift des Versicherers, räumlicher Geltungsbereich</em></p>
+<h2>Verbraucherstreitbeilegung</h2>
+<p>Wir sind nicht bereit oder verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.</p>
+</div></main>
+
+<footer>
+  <div class="wrap foot">
+    <span>© <span id="year"></span> Zahnarztpraxis Dr. Gabriele Deibler &amp; Dr. Roland Deibler</span>
+    <span><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a></span>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+  const toggle = document.querySelector('.menu-toggle'), menu = document.getElementById('menu');
+  toggle.addEventListener('click', () => {
+    const open = menu.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open);
+  });
+  menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+    menu.classList.remove('open'); toggle.setAttribute('aria-expanded', false);
+  }));
+</script>
+</body>
+</html>

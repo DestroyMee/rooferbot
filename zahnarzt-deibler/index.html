@@ -62,7 +62,9 @@
     .section-head{max-width:680px;margin-bottom:44px}
 
     /* Leistungen */
-    .grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+    .grid-4{display:grid;grid-template-columns:repeat(6,1fr);gap:22px}
+    .grid-4 > *{grid-column:span 2}
+    .grid-4 > :nth-child(n+4){grid-column:span 3}
     .card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:28px;transition:transform .2s,box-shadow .2s}
     .card:hover{transform:translateY(-3px);box-shadow:0 14px 30px -20px rgba(20,35,43,.3)}
     .icon{width:52px;height:52px;border-radius:12px;background:var(--brand-soft);display:grid;place-items:center;margin-bottom:18px}
@@ -75,6 +77,9 @@
     .doctor{display:flex;gap:18px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:20px}
     .avatar{width:72px;height:72px;border-radius:50%;background:linear-gradient(135deg,var(--brand),#3aa0a8);color:#fff;display:grid;place-items:center;font-weight:650;font-size:1.3rem;flex:none}
     .doctor small{color:var(--muted)}
+    .photo{margin:0;display:flex;gap:18px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:14px}
+    .photo img{width:140px;height:200px;object-fit:cover;border-radius:10px;flex:none}
+    .photo figcaption{color:var(--muted);font-size:.95rem}
     .patients{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0 0;padding:0;list-style:none}
     .patients li{display:flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 14px;font-weight:500;font-size:.95rem}
 
@@ -110,8 +115,10 @@
 
     @media (max-width:960px){
       .hero-grid,.two-col,.contact-grid{grid-template-columns:1fr;gap:36px}
-      .grid-4{grid-template-columns:repeat(2,1fr)}
       .grid-3{grid-template-columns:1fr}
+      .grid-4{grid-template-columns:1fr 1fr}
+      .grid-4 > *, .grid-4 > :nth-child(n+4){grid-column:auto}
+      .grid-4 > :last-child{grid-column:1 / -1}
     }
     @media (max-width:760px){
       body{font-size:16px}
@@ -123,8 +130,8 @@
       nav ul{flex-direction:column;gap:0;padding:8px 24px 16px}
       nav li a{display:block;padding:12px 0;border-bottom:1px solid var(--line)}
       .nav .btn.header-cta{display:none}
-      .grid-4{grid-template-columns:1fr}
       footer a{margin:0 20px 0 0}
+      .grid-4{grid-template-columns:1fr}
     }
   </style>
 </head>
@@ -159,7 +166,7 @@
       <div>
         <span class="eyebrow">Gemeinschaftspraxis in Weilimdorf</span>
         <h1>Moderne Zahnmedizin mit Zeit für Sie.</h1>
-        <p class="lead">Dr. Gabriele Deibler und Dr. Roland Deibler behandeln Sie mit Erfahrung, Ruhe und viel Geduld. Unsere Schwerpunkte sind Implantologie, Wurzelkanalbehandlungen und hochwertiger Zahnersatz aus der CAD-Fertigung.</p>
+        <p class="lead">Dr. Gabriele Deibler und Dr. Roland Deibler behandeln Sie mit Erfahrung, Ruhe und viel Geduld. Unsere Schwerpunkte sind Implantologie, Laserzahnheilkunde, Wurzelkanalbehandlungen und hochwertiger Zahnersatz aus der CAD-Fertigung.</p>
         <div class="actions">
           <a class="btn" href="#kontakt">Termin vereinbaren</a>
           <a class="btn ghost" href="#leistungen">Unsere Leistungen</a>
@@ -202,6 +209,11 @@
           <p>Fester Halt statt Lücke: Zahnimplantate ersetzen verlorene Zähne dauerhaft und sehen natürlich aus.</p>
         </article>
         <article class="card">
+          <div class="icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0e6f7a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21l9-9"/><path d="M14 4v3M20 10h-3M18.5 5.5l-2 2M12 2v1M22 12h-1"/><circle cx="13.5" cy="10.5" r="1.5"/></svg></div>
+          <h3>Laserzahnheilkunde</h3>
+          <p>Der Laser macht viele Behandlungen schonender, zum Beispiel am Zahnfleisch oder bei der Wurzelkanalbehandlung.</p>
+        </article>
+        <article class="card">
           <div class="icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0e6f7a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7.5 3C5 3 3.5 5 3.5 7.5c0 2 .8 3.3 1.3 5 .6 2.3.7 8.5 2.7 8.5 1.8 0 1.6-5 4.5-5s2.7 5 4.5 5c2 0 2.1-6.2 2.7-8.5.5-1.7 1.3-3 1.3-5C20.5 5 19 3 16.5 3c-2 0-2.8 1.2-4.5 1.2S9.5 3 7.5 3z"/><path d="M12 8v8"/></svg></div>
           <h3>Endodontologie</h3>
           <p>Wurzelkanalbehandlungen mit Sorgfalt und Präzision, damit Ihr eigener Zahn möglichst lange erhalten bleibt.</p>
@@ -240,9 +252,12 @@
         </div>
         <div class="doctor">
           <div class="avatar" aria-hidden="true">RD</div>
-          <div><h3 style="margin:0">Dr. Roland Deibler</h3><small>Zahnarzt</small></div>
+          <div><h3 style="margin:0">Dr. Roland Deibler</h3><small>Zahnarzt · Tätigkeitsschwerpunkte: Implantologie, Laserzahnheilkunde, Endodontologie</small></div>
         </div>
-        <p class="note" style="margin:6px 0 0">Hier können später Fotos der Ärzte und des Praxisteams stehen.</p>
+        <figure class="photo">
+          <img src="img/wartezimmer.jpg" alt="Wartezimmer der Praxis mit Kinderecke, kleinem Tisch und bunten Bildern an der Wand" width="179" height="299" loading="lazy">
+          <figcaption>Unser Wartezimmer, mit einer kleinen Spielecke für Kinder.</figcaption>
+        </figure>
       </div>
     </div>
   </section>
